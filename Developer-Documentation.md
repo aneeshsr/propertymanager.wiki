@@ -16,7 +16,8 @@ We are planning to use Google Web Toolkit - Google's development toolkit for bui
 
 We would be using MVP framework - Model, View, Presenter framework as suggested for large scale application development. This provides two main advantages:
 * Decouples development allowing multiple developers to work together
-* Creation of lightweight tests
+* Creation of lightweight tests  
+
   **Model**
 
 
