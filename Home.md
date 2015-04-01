@@ -1,3 +1,3 @@
-# Welcome to the propertymanager wiki!
+# Welcome to the Property Manager wiki!
 
 
