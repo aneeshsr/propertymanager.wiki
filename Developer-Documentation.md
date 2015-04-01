@@ -20,7 +20,7 @@ We would be using MVP framework - Model, View, Presenter framework as suggested 
 
   **Model**
 
-![Relational Model](https://github.com/aneeshsr/propertymanager/documentation/relationalmodel/image.png)
+![Relational Model](https://github.com/aneeshsr/propertymanager/documentation/Penguins.jpg)
 
 << Under construction >>
 
