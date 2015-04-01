@@ -20,14 +20,15 @@ We would be using MVP framework - Model, View, Presenter framework as suggested 
 
   **Model**
 
+![Relational Model](https://github.com/aneeshsr/propertymanager/documentation/relationalmodel/image.png)
 
+<< Under construction >>
 
 ## Getting Started
 
-###GWT-SDK download:
+* GWT-SDK download:
 http://www.gwtproject.org/download.html
-### Eclipse download:
+* Eclipse download:
 
 
 
-![Relational Model](https://github.com/aneeshsr/propertymanager/documentation/relationalmodel/image.png)
