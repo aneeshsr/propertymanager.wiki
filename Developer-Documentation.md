@@ -6,6 +6,7 @@
   * **Web Framework** : GWT 2.3.0
   * **Database** : MySQL 
   * **Server** : Apache Tomcat 7.0.21
+  * **Others** : Hibernate
 
 ## Description
 
