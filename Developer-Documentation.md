@@ -14,7 +14,15 @@
 ### GWT
 We are planning to use Google Web Toolkit - Google's development toolkit for building and optimizing complex browser-based applications. It provides both high-performance web applications and productivity to the developers. GWT is used by many products at Google, including AdWords, AdSense, Flights, Hotel Finder, Offers, Wallet, Blogger. It’s open source, completely free, and used by thousands of developers around the world.
 
-We make use of MVP framework
+We would be using MVP framework
+
+
+## Getting Started
+
+###GWT-SDK download:
+http://www.gwtproject.org/download.html
+### Eclipse download:
+
 
 
 ![Relational Model](https://github.com/aneeshsr/propertymanager/documentation/relationalmodel/image.png)
