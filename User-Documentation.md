@@ -7,7 +7,7 @@ Property manager is an open source web application for the management, control, 
 * Tenants Maintenance
 * Personnel
 
-# Functionalities
+### Functionalities
 * Maintenance
 * Repair
 * Cleaning
