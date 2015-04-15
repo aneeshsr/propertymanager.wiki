@@ -12,3 +12,6 @@ Property manager is an open source web application for the management, control, 
 * Repair
 * Cleaning
 * Construction
+
+### News
+Property Manager 1.0.0 User Creation and Registration will be released on 04/17/2015
