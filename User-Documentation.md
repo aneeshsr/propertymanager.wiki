@@ -19,3 +19,9 @@ Property Manager 1.0.0 User Creation and Registration will be released on 04/17/
 # Getting Started
 1. Read the documentation.
 2. Discuss it on the mailing list.
+
+### Getting Involved
+Property manager is an open source volunteer project. We encourage you to learn about the project and contribute your expertise. Here are some starters:
+1. How to contribute
+2. Give us feedback: What can we do better?
+3. Join the mailing list: Meet the community.
