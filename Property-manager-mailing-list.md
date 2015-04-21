@@ -26,3 +26,12 @@ Unsubscribe from List by email.<br>
 
 **Note**<br>
 In order to post to the list, it is necessary to first subscribe to it.
+
+Commits
+If you'd like to see changes made in Property manager version control system then subscribe to the Property manager commit mailing list.<br>
+The Property Manager commit mailing list is : asreekumar@luc.edu,bsingh2@luc.edu<br>
+Subscribe to List by email.<br>
+Unsubscribe from List by email.<br>
+
+**Note**<br>
+In order to post to the list, it is necessary to first subscribe to it.
