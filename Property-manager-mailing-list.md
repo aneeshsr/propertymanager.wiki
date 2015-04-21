@@ -14,7 +14,7 @@ The Property manager user mailing list is :bsingh2@luc.edu<br>
 Subscribe to List by email.<br>
 Unsubscribe from List by email.<br>
 
-### Note
+**Note**<br>
 In order to post to the list, it is necessary to first subscribe to it.
 
 ### **Developers**
@@ -24,5 +24,5 @@ The Property Manager developer mailing list is : asreekumar@luc.edu,bsingh2@luc.
 Subscribe to List by email.<br>
 Unsubscribe from List by email.<br>
 
-### Note
+**Note**<br>
 In order to post to the list, it is necessary to first subscribe to it.
