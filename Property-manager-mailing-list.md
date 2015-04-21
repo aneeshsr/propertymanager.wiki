@@ -10,4 +10,19 @@ For discussion relevant to Property manager please subscribe to general mailing 
 ### **Users**
 If you use Property manager, please subscribe to the Property manager user mailing list.
 
-The Property manager user mailing list is :
+The Property manager user mailing list is :bsingh2@luc.edu
+Subscribe to List by email.
+Unsubscribe from List by email.
+
+### Note
+In order to post to the list, it is necessary to first subscribe to it.
+
+### **Developers**
+If you'd like to contribute to Property Manager, please subscribe to the Property Manager developer mailing list.
+
+The Property Manager developer mailing list is : asreekumar@luc.edu,bsingh2@luc.edu
+Subscribe to List by email.
+Unsubscribe from List by email.
+
+### Note
+In order to post to the list, it is necessary to first subscribe to it.
