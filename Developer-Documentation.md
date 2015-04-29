@@ -18,19 +18,18 @@ We would be using MVP framework - Model, View, Presenter framework as suggested 
 * Decouples development allowing multiple developers to work together
 * Creation of lightweight tests  
 
-  **Model**
-
-[Relational Model](https://github.com/aneeshsr/propertymanager/blob/master/documentation/RelationalModel.png)
+### Database Model
 
 ![Relational Model](https://github.com/aneeshsr/propertymanager/blob/master/documentation/RelationalModel.png)
 
-<< Under construction >>
+
 
 ## Getting Started
 
 * GWT-SDK download:
 http://www.gwtproject.org/download.html
 * Eclipse download:
+http://eclipse.org/downloads/
 
 
 
