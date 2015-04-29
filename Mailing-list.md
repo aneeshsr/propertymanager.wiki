@@ -23,6 +23,7 @@ If you'd like to contribute to Property Manager, please subscribe to the Propert
 
 The Property Manager developer mailing list is :<br>
 [Open Property Manager Developer Web Forum] (https://groups.google.com/forum/#!forum/openpropertymanager)
+
 Please follow instructions provided in the above link and subscribe to group.<br>
 
 **Note**<br>
