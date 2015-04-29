@@ -2,4 +2,4 @@
 
 Please find link to the milestones created for this project:
 
-[Milestones][()
+[Milestones][(https://github.com/aneeshsr/propertymanager/milestones)
