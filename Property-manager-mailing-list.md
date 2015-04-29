@@ -28,10 +28,11 @@ Unsubscribe from List by email.<br>
 In order to post to the list, it is necessary to first subscribe to it.
 
 ### **Commits**
-If you'd like to see changes made in Property manager [Version History](https://github.com/aneeshsr/propertymanager/wiki/Version-History-and-Feature-Release-Plan) then subscribe to the Property manager commit mailing list.<br>
-The Property Manager commit mailing list is : asreekumar@luc.edu,bsingh2@luc.edu<br>
-Subscribe to List by email.<br>
-Unsubscribe from List by email.<br>
+If you'd like to see changes made in Property manager [Version History](https://github.com/aneeshsr/propertymanager/wiki/Version-History-and-Feature-Release-Plan) then subscribe to the Property manager google web forum.<br>
+The Property Manager web forum link is : <br>
+(https://groups.google.com/forum/#!forum/openpropertymanager)
+You can follow the above link and click on Subscribe to group to be added to the group.
+<br>
 
 **Note**<br>
 In order to post to the list, it is necessary to first subscribe to it.
