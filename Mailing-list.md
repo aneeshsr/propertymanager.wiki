@@ -22,7 +22,7 @@ In order to post to the list, it is necessary to first subscribe to it.
 If you'd like to contribute to Property Manager, please subscribe to the Property Manager developer mailing list.
 
 The Property Manager developer mailing list is :<br>
-[Open Property Manager Developer Web Forum] (https://groups.google.com/forum/#!forum/openpropertymanager)
+[Open Property Manager Developer Forum] (https://groups.google.com/forum/#!forum/openpropertymanager)
 
 Please follow instructions provided in the above link and subscribe to group.<br>
 
@@ -32,7 +32,8 @@ In order to post to the list, it is necessary to first subscribe to it.
 ### **Commits**
 If you'd like to see changes made in Property manager [Version History](https://github.com/aneeshsr/propertymanager/wiki/Version-History-and-Feature-Release-Plan) then subscribe to the Property manager google web forum.<br>
 The Property Manager web forum link is : <br>
-[Open Property Manager Web Forum] (https://groups.google.com/forum/#!forum/openpropertymanager)
+[Open Property Manager Developer Forum] (https://groups.google.com/forum/#!forum/openpropertymanager)
+
 Please follow instructions provided in the above link and Subscribe to group.<br>
 
 **Note**<br>
