@@ -4,5 +4,12 @@ All documentation related to the Property Manager Open Source project would be p
 
 Please find all documentation related to the following on the right pages to the right side:
 
-### * Developer Documentation
-### * Mailing List
+* Developer Documentation
+* Mailing List
+* Issue Tracking
+* Related Projects
+* User Documentation
+* Version History and Feature Release Plan
+
+
+
