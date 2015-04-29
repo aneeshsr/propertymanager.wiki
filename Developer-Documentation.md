@@ -22,6 +22,8 @@ We would be using MVP framework - Model, View, Presenter framework as suggested 
 
 [Relational Model](https://github.com/aneeshsr/propertymanager/blob/master/documentation/RelationalModel.png)
 
+![Relational Model](https://github.com/aneeshsr/propertymanager/blob/master/documentation/RelationalModel.png)
+
 << Under construction >>
 
 ## Getting Started
