@@ -1,4 +1,4 @@
-# Property manager Mailing Lists
+# Property Manager Mailing Lists
 * General
 * Users
 * Developers
