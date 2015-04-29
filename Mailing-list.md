@@ -10,8 +10,8 @@ For discussion relevant to Property manager please subscribe to general mailing 
 ### **Users**
 If you use Property manager, please subscribe to the Property manager user mailing list.
 
-The Property manager user mailing list is : <br>
-[Open Property Manager User Forum] (https://groups.google.com/forum/#!forum/openpropertymanager)
+The Property manager user web forum is : <br>
+[Open Property Manager User Forum] (https://groups.google.com/forum/#!forum/openpropertymanagerusers)
 
 Please follow instructions provided in the above link and Subscribe to group.<br>
 
